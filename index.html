@@ -3,145 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio introduction for Sibashis Patra, Senior Associate and SQL database professional.">
-  <title>Sibashis Patra | SQL & Database Professional</title>
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Sibashis Patra — Senior Associate and SQL database professional based in Bangalore.">
+  <title>Sibashis Patra | SQL Database Professional</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-mark">SP</span>
-        <span>Sibashis Patra</span>
-      </a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#experience">Experience</a>
-      </nav>
-      <a class="button button-small" href="mailto:sibashispatra321@gmai.com">Get in touch</a>
-    </header>
+  <div class="noise" aria-hidden="true"></div>
 
-    <main id="top">
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Available for opportunities</p>
-          <h1>Building reliable data with <em>precision.</em></h1>
-          <p class="intro">I’m <strong>Sibashis Patra</strong>, a Senior Associate and database professional with 3+ years of experience optimizing SQL systems and supporting data-driven applications.</p>
-          <div class="hero-actions">
-            <a class="button" href="mailto:sibashispatra321@gmai.com">Email me <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Sibashis Patra home">
+      <span class="brand-mark">SP</span>
+      <span class="brand-name">Sibashis Patra</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+      <span class="sr-only">Open menu</span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a class="nav-contact" href="#contact">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="availability"><span></span> Available for opportunities</p>
+        <h1 id="hero-title">I turn complex data into <em>clear decisions.</em></h1>
+        <p class="hero-lead">Senior Associate and database professional specializing in SQL development, database optimization, and reliable data solutions.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#experience">Explore my work <span>↓</span></a>
+          <a class="text-button" href="mailto:sibashispatra321@gmail.com">Let’s talk <span>↗</span></a>
+        </div>
+      </div>
+
+      <aside class="profile-panel reveal" aria-label="Professional profile">
+        <div class="profile-visual">
+          <div class="code-window">
+            <div class="window-bar"><span></span><span></span><span></span></div>
+            <pre><code><b>SELECT</b> role,
+       expertise,
+       experience
+<b>FROM</b> professional_profile
+<b>WHERE</b> location = 'Bangalore';</code></pre>
+          </div>
+          <div class="profile-monogram">SP</div>
+        </div>
+        <div class="profile-details">
+          <div>
+            <span>Current role</span>
+            <strong>Senior Associate</strong>
+          </div>
+          <div>
+            <span>Based in</span>
+            <strong>Bangalore, India</strong>
           </div>
         </div>
+      </aside>
 
-        <div class="profile-card" aria-label="Profile summary">
-          <div class="profile-art">
-            <div class="initials">SP</div>
-            <div class="grid-lines"></div>
-          </div>
-          <div class="profile-meta">
-            <div>
-              <span class="meta-label">Role</span>
-              <strong>Senior Associate</strong>
-            </div>
-            <div>
-              <span class="meta-label">Location</span>
-              <strong>Bangalore, India</strong>
-            </div>
-          </div>
+      <div class="scroll-note"><span></span> Scroll to discover</div>
+    </section>
+
+    <section class="metrics" aria-label="Career highlights">
+      <article class="metric reveal">
+        <strong data-count="3">3+</strong>
+        <span>Years of IT experience</span>
+      </article>
+      <article class="metric reveal">
+        <strong>SQL</strong>
+        <span>Core technical expertise</span>
+      </article>
+      <article class="metric reveal">
+        <strong>CIRCANA</strong>
+        <span>Enterprise project</span>
+      </article>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="section-heading reveal">
+        <p><span>01</span> About</p>
+        <h2>Purpose-built for reliability.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-highlight reveal">
+          <p class="large-copy">I design and maintain database solutions that stay secure, performant, and ready to scale.</p>
         </div>
-      </section>
+        <div class="about-text reveal">
+          <p>I am seeking to build a strong career in a result-oriented organization where I can take responsibility, apply my technical skills, and continue upgrading my knowledge.</p>
+          <p>I value structured thinking, careful analysis, and collaborative problem-solving across development and business teams.</p>
+        </div>
+      </div>
+    </section>
 
-      <section class="stats" aria-label="Career highlights">
-        <article>
-          <strong>3+</strong>
-          <span>Years in IT</span>
+    <section class="expertise section-shell" id="expertise">
+      <div class="section-heading reveal">
+        <p><span>02</span> Expertise</p>
+        <h2>How I create impact.</h2>
+      </div>
+
+      <div class="expertise-grid">
+        <article class="expertise-card reveal">
+          <span class="card-index">01</span>
+          <div class="card-icon" aria-hidden="true">⌁</div>
+          <h3>SQL Development</h3>
+          <p>Complex queries, transactions, stored procedures, views, and indexing.</p>
         </article>
-        <article>
-          <strong>SQL</strong>
-          <span>Core expertise</span>
+        <article class="expertise-card reveal">
+          <span class="card-index">02</span>
+          <div class="card-icon" aria-hidden="true">▦</div>
+          <h3>Database Design</h3>
+          <p>Relational structures, normalization, data modeling, integrity, and warehousing.</p>
         </article>
-        <article>
-          <strong>2</strong>
-          <span>Enterprise domains</span>
+        <article class="expertise-card reveal">
+          <span class="card-index">03</span>
+          <div class="card-icon" aria-hidden="true">↗</div>
+          <h3>Performance</h3>
+          <p>Query optimization, troubleshooting, monitoring, scalability, and resource planning.</p>
         </article>
-      </section>
+        <article class="expertise-card reveal">
+          <span class="card-index">04</span>
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>Data Security</h3>
+          <p>Access control, confidentiality, database protection, and availability.</p>
+        </article>
+      </div>
+    </section>
 
-      <section class="about section" id="about">
-        <div class="section-heading">
-          <p class="section-label">01 / About</p>
-          <h2>Focused on performance,<br>security &amp; clarity.</h2>
-        </div>
-        <div class="about-copy">
-          <p>My goal is to contribute to an ambitious, result-oriented organization where I can apply my database skills, solve complex problems, and continue expanding my knowledge.</p>
-          <p>I enjoy designing dependable database structures, writing efficient SQL, improving system performance, and collaborating across technical teams.</p>
-        </div>
-      </section>
+    <section class="experience section-shell" id="experience">
+      <div class="section-heading reveal">
+        <p><span>03</span> Experience</p>
+        <h2>One track record.<br>Growing impact.</h2>
+      </div>
 
-      <section class="skills section" id="skills">
-        <div class="section-heading">
-          <p class="section-label">02 / Expertise</p>
-          <h2>Technical toolkit</h2>
+      <article class="timeline-card reveal">
+        <div class="timeline-meta">
+          <span>Current position</span>
+          <time datetime="2020-01">January 2020 — Present</time>
         </div>
-        <div class="skill-grid">
-          <article class="skill-card">
-            <span class="skill-number">01</span>
-            <h3>SQL Development</h3>
-            <p>Complex queries, transactions, stored procedures, views, and indexing.</p>
-          </article>
-          <article class="skill-card">
-            <span class="skill-number">02</span>
-            <h3>Database Design</h3>
-            <p>Relational design, normalization, data modeling, and data integrity.</p>
-          </article>
-          <article class="skill-card">
-            <span class="skill-number">03</span>
-            <h3>Optimization</h3>
-            <p>Performance tuning, troubleshooting, scalability, and resource planning.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="experience section" id="experience">
-        <div class="section-heading">
-          <p class="section-label">03 / Experience</p>
-          <h2>Where I contribute</h2>
-        </div>
-        <article class="experience-card">
-          <div class="experience-top">
-            <div>
-              <p class="company">Genpact India Private Limited</p>
-              <h3>Senior Associate</h3>
-            </div>
-            <time>Jan 2020 — Present</time>
+        <div class="timeline-main">
+          <div>
+            <h3>Senior Associate</h3>
+            <p class="employer">Genpact India Private Limited</p>
           </div>
-          <div class="experience-content">
-            <p>Supporting database engineering for the CIRCANA e-commerce and consumer analytics project.</p>
+          <div class="timeline-details">
+            <p>Supporting database engineering for CIRCANA, an e-commerce and consumer analytics project.</p>
             <ul>
-              <li>Designing tables, indexes, views, and stored procedures</li>
-              <li>Optimizing SQL and resolving database performance issues</li>
-              <li>Maintaining data integrity and secure access controls</li>
-              <li>Collaborating with developers and project stakeholders</li>
+              <li>Designed tables, indexes, views, and stored procedures</li>
+              <li>Optimized SQL scripts and resolved performance issues</li>
+              <li>Maintained data integrity and database security controls</li>
+              <li>Partnered with developers, analysts, and stakeholders</li>
             </ul>
           </div>
-        </article>
-      </section>
+        </div>
+      </article>
+    </section>
 
-      <section class="contact" id="contact">
-        <p>Have a role or project in mind?</p>
-        <h2>Let’s work together.</h2>
-        <a class="button button-light" href="mailto:sibashispatra321@gmai.com">sibashispatra321@gmai.com <span aria-hidden="true">↗</span></a>
-      </section>
-    </main>
+    <section class="education section-shell" id="education">
+      <div class="section-heading reveal">
+        <p><span>04</span> Education</p>
+        <h2>Academic foundation.</h2>
+      </div>
+      <article class="education-card reveal">
+        <span class="education-year">2015</span>
+        <div>
+          <h3>Bachelor of Technology</h3>
+          <p>Vignan Institute of Technology and Management</p>
+        </div>
+        <span class="education-location">Andhra Pradesh, India</span>
+      </article>
+    </section>
 
-    <footer>
-      <span>© <span id="year"></span> Sibashis Patra</span>
-      <span>Bangalore, Karnataka</span>
-    </footer>
-  </div>
+    <section class="contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <p class="contact-kicker reveal">Have an opportunity in mind?</p>
+      <h2 class="reveal">Let’s build something<br><em>dependable.</em></h2>
+      <a class="contact-button reveal" href="mailto:sibashispatra321@gmail.com">
+        sibashispatra321@gmail.com <span>↗</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">SP</span><span>Sibashis Patra</span></a>
+    <p>© <span id="year"></span> Sibashis Patra</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>

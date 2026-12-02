@@ -1,21 +1,41 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
-const revealTargets = document.querySelectorAll(".section, .stats, .profile-card");
+const revealElements = document.querySelectorAll(".reveal");
 
-revealTargets.forEach((element) => {
-  element.style.opacity = "0";
-  element.style.transform = "translateY(18px)";
-  element.style.transition = "opacity 700ms ease, transform 700ms ease";
-});
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -40px" });
 
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.style.opacity = "1";
-      entry.target.style.transform = "translateY(0)";
-      observer.unobserve(entry.target);
-    }
+  revealElements.forEach((element, index) => {
+    element.style.transitionDelay = `${Math.min(index % 4, 3) * 70}ms`;
+    revealObserver.observe(element);
   });
-}, { threshold: 0.12 });
+} else {
+  revealElements.forEach((element) => element.classList.add("is-visible"));
+}
 
-revealTargets.forEach((element) => observer.observe(element));
+const menuButton = document.querySelector(".menu-button");
+const mainNav = document.querySelector(".main-nav");
+
+if (menuButton && mainNav) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+    menuButton.setAttribute("aria-expanded", String(!isOpen));
+    mainNav.classList.toggle("is-open", !isOpen);
+    document.body.classList.toggle("menu-open", !isOpen);
+  });
+
+  mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      menuButton.setAttribute("aria-expanded", "false");
+      mainNav.classList.remove("is-open");
+      document.body.classList.remove("menu-open");
+    });
+  });
+}
